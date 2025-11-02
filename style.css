@@ -1,0 +1,24 @@
+header,footer{
+    background-color: rgb(23, 23, 113);
+    text-align: center;
+    padding: 10px;
+}
+header a{
+    color:black;
+}
+main h2{ 
+    color:rgb(23, 23, 113);
+}
+
+.container{
+    display:flex;
+     justify-content: center;
+    flex-wrap:wrap;
+    gap: 40px;
+}
+.card{
+   
+    padding: 10px;
+    margin: 10px;
+border-radius: 10px;
+}
